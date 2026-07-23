@@ -2,7 +2,7 @@
 
 Landing page cinematográfica para a **Jaguar**, marca fictícia de energético. Construída como uma experiência de storytelling — força, velocidade e mistério de uma onça-pintada na Amazônia — com HTML5, CSS3 e JavaScript puro, sem frameworks nem bibliotecas.
 
-**[▶ Ver demo ao vivo](#)** — publique via GitHub Pages (veja abaixo) e cole o link aqui.
+**[▶ Ver demo ao vivo](https://marcossouzatavares.github.io/energy-drink-jaguar/)**
 
 ## Stack
 
