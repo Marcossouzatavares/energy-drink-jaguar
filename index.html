@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JAGUAR — Energy Drink | Libere a fera que existe em você</title>
+<meta name="description" content="JAGUAR Energy Drink. Força, foco e performance sem limites. Inspirado no maior predador das Américas.">
+<meta name="theme-color" content="#050505">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="midia/logo.png">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__mark">
+    <img src="midia/logo.png" alt="" class="preloader__logo">
+    <span class="preloader__word">JAGUAR</span>
+  </div>
+  <div class="preloader__bar"><span class="preloader__bar-fill" id="preloaderFill"></span></div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor__dot"></div>
+  <div class="cursor__ring"></div>
+</div>
+
+<!-- ============ NOISE / GRAIN OVERLAY ============ -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <a href="#hero" class="site-header__logo" data-cursor="link">
+    <img src="midia/logo.png" alt="" class="site-header__logo-mark" aria-hidden="true">
+    <span>JAGUAR</span>
+  </a>
+
+  <nav class="site-header__nav" id="siteNav">
+    <a href="#origem" data-cursor="link">Origem</a>
+    <a href="#ingredientes" data-cursor="link">Ingredientes</a>
+    <a href="#sabores" data-cursor="link">Sabores</a>
+    <a href="#onde-encontrar" data-cursor="link">Onde Encontrar</a>
+    <a href="#faq" data-cursor="link">FAQ</a>
+  </nav>
+
+  <a href="#sabores" class="btn btn--ghost site-header__cta magnetic" data-cursor="link">Ver Sabores</a>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero" data-reveal-section>
+    <div class="hero__media">
+      <video
+        class="hero__video"
+        id="heroVideo"
+        poster="midia/home.png"
+        muted
+        loop
+        playsinline
+        preload="none">
+        <source src="midia/video-jaguar.mp4" type="video/mp4">
+      </video>
+      <img src="midia/home.png" alt="Onça-pintada na floresta amazônica à noite, com um raio ao fundo e a lata Jaguar Energy Drink em primeiro plano" class="hero__poster" id="heroPoster">
+      <div class="hero__vignette"></div>
+      <div class="hero__grade"></div>
+      <canvas class="hero__fx" id="heroFx" aria-hidden="true"></canvas>
+      <div class="hero__lightning" id="heroLightning" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero__content">
+      <h1 class="hero__title" data-reveal="mask" data-delay="0">
+        <span class="line">LIBERE A FERA</span>
+        <span class="line">QUE EXISTE <em>EM VOCÊ</em></span>
+      </h1>
+      <p class="hero__subtext" data-reveal="fade-up" data-delay="2">
+        Energia intensa. Foco absoluto.<br>
+        Performance sem limites.
+      </p>
+      <div class="hero__actions" data-reveal="fade-up" data-delay="3">
+        <a href="#origem" class="btn btn--gold magnetic" data-cursor="link">
+          <span>Conheça Jaguar</span>
+        </a>
+        <a href="#sabores" class="btn btn--outline magnetic" data-cursor="link">
+          <span>Ver Sabores</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-cue" aria-hidden="true">
+      <span>Role para explorar</span>
+      <div class="hero__scroll-line"><i></i></div>
+    </div>
+  </section>
+
+  <!-- ============ SEÇÃO 2 — ORIGEM ============ -->
+  <section class="origin" id="origem" data-reveal-section>
+    <div class="origin__glow" aria-hidden="true"></div>
+    <div class="section-inner origin__grid">
+      <div class="origin__text">
+        <p class="eyebrow" data-reveal="fade-up">A Origem</p>
+        <h2 class="split-words" data-reveal="words">A Origem da Energia</h2>
+        <p class="origin__lede split-words" data-reveal="words" data-delay="1">
+          Inspirado na força do maior predador das Américas.
+        </p>
+        <p class="body-text" data-reveal="fade-up" data-delay="2">
+          Criado para quem busca intensidade. Cada lata carrega o instinto de um caçador
+          que nunca hesita — precisão, silêncio e explosão de força no exato momento em que importa.
+        </p>
+        <p class="body-text" data-reveal="fade-up" data-delay="3">
+          Energia que desperta o instinto. Não é apenas uma bebida — é a permissão para
+          agir sem freios quando o mundo pede performance.
+        </p>
+        <a href="#ingredientes" class="btn btn--outline magnetic" data-reveal="fade-up" data-delay="4" data-cursor="link">
+          <span>Descubra a fórmula</span>
+        </a>
+      </div>
+
+      <div class="origin__visual" data-reveal="scale" data-delay="1">
+        <div class="origin__can-stage" id="originCanStage">
+          <div class="origin__can-glow"></div>
+          <div class="origin__can-tilt" id="originCanTilt">
+            <img src="midia/embalagem.png" alt="Lata Jaguar Energy Drink" class="origin__can" id="originCan" loading="lazy">
+          </div>
+          <div class="origin__can-shadow"></div>
+          <div class="origin__ring origin__ring--1"></div>
+          <div class="origin__ring origin__ring--2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEÇÃO 3 — INGREDIENTES ============ -->
+  <section class="ingredients" id="ingredientes" data-reveal-section>
+    <div class="section-inner">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal="fade-up">Fórmula Premium</p>
+        <h2 data-reveal="fade-up" data-delay="1">Ingredientes Premium</h2>
+        <p class="section-head__lede body-text" data-reveal="fade-up" data-delay="2">
+          Cada componente selecionado para sustentar energia real, sem quedas bruscas.
+        </p>
+      </header>
+
+      <div class="ingredients__grid">
+        <article class="ing-card" data-reveal="fade-up" data-delay="0">
+          <div class="ing-card__glow"></div>
+          <div class="ing-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M27 4 12 27h9l-4 17 19-25h-10z" /></svg>
+          </div>
+          <h3>Cafeína</h3>
+          <p>Ativação imediata do sistema nervoso central. Foco instantâneo, sem hesitação.</p>
+        </article>
+
+        <article class="ing-card" data-reveal="fade-up" data-delay="1">
+          <div class="ing-card__glow"></div>
+          <div class="ing-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M24 4c8 6 16 14 16 24a16 16 0 0 1-32 0C8 18 16 10 24 4z" /></svg>
+          </div>
+          <h3>Taurina</h3>
+          <p>Suporte à performance muscular e cognitiva em momentos de alta exigência.</p>
+        </article>
+
+        <article class="ing-card" data-reveal="fade-up" data-delay="2">
+          <div class="ing-card__glow"></div>
+          <div class="ing-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M24 14v10l7 7"/></svg>
+          </div>
+          <h3>Vitaminas B</h3>
+          <p>Metabolismo energético otimizado, sustentando o ritmo até o último minuto.</p>
+        </article>
+
+        <article class="ing-card" data-reveal="fade-up" data-delay="3">
+          <div class="ing-card__glow"></div>
+          <div class="ing-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M24 6c6 4 4 10 0 12-4-2-6-8 0-12z"/><path d="M24 18c10 2 16 12 12 24-8-2-16-8-16-16"/><path d="M24 18c-10 2-16 12-12 24 8-2 16-8 16-16"/></svg>
+          </div>
+          <h3>Guaraná</h3>
+          <p>Extrato amazônico de liberação prolongada — a raiz da energia Jaguar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEÇÃO 4 — BENEFÍCIOS ============ -->
+  <section class="benefits" id="beneficios" data-reveal-section>
+    <div class="section-inner">
+      <header class="section-head section-head--center">
+        <p class="eyebrow" data-reveal="fade-up">Por que Jaguar</p>
+        <h2 data-reveal="fade-up" data-delay="1">Benefícios</h2>
+      </header>
+
+      <div class="benefits__orbit" id="benefitsOrbit">
+        <svg class="benefits__lines" viewBox="0 0 800 800" id="benefitsLines" aria-hidden="true">
+          <line x1="400" y1="400" x2="400" y2="120" class="orbit-line" data-line="0"/>
+          <line x1="400" y1="400" x2="680" y2="400" class="orbit-line" data-line="1"/>
+          <line x1="400" y1="400" x2="400" y2="680" class="orbit-line" data-line="2"/>
+          <line x1="400" y1="400" x2="120" y2="400" class="orbit-line" data-line="3"/>
+        </svg>
+
+        <div class="benefits__center" data-reveal="scale">
+          <img src="midia/embalagem.png" alt="Lata Jaguar Energy Drink" class="benefits__can" loading="lazy">
+          <div class="benefits__center-glow"></div>
+        </div>
+
+        <div class="benefits__node benefits__node--top" data-reveal="fade-up" data-delay="1">
+          <span class="benefits__node-icon">⚡</span>
+          <h3>Energia</h3>
+          <p>Disparo imediato, sem quedas.</p>
+        </div>
+        <div class="benefits__node benefits__node--right" data-reveal="fade-right" data-delay="2">
+          <span class="benefits__node-icon">◎</span>
+          <h3>Foco</h3>
+          <p>Clareza mental sob pressão.</p>
+        </div>
+        <div class="benefits__node benefits__node--bottom" data-reveal="fade-up" data-delay="3">
+          <span class="benefits__node-icon">✦</span>
+          <h3>Resistência</h3>
+          <p>Sustentação até o limite.</p>
+        </div>
+        <div class="benefits__node benefits__node--left" data-reveal="fade-left" data-delay="4">
+          <span class="benefits__node-icon">▲</span>
+          <h3>Performance</h3>
+          <p>Explosão no momento certo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEÇÃO 6 — SABORES ============ -->
+  <section class="flavors" id="sabores" data-reveal-section>
+    <header class="section-head">
+      <p class="eyebrow" data-reveal="fade-up">A Matilha</p>
+      <h2 data-reveal="fade-up" data-delay="1">Sabores</h2>
+      <p class="section-head__lede body-text" data-reveal="fade-up" data-delay="2">Arraste para explorar o território.</p>
+    </header>
+
+    <div class="flavors__track-wrap">
+      <div class="flavors__track" id="flavorsTrack">
+        <article class="flavor-card" data-flavor="original" style="--flavor-hue:0deg; --flavor-color:#FFD400;">
+          <div class="flavor-card__bg"></div>
+          <canvas class="flavor-card__fx"></canvas>
+          <img src="midia/embalagem.png" alt="Jaguar Original" class="flavor-card__can" loading="lazy">
+          <div class="flavor-card__body">
+            <span class="flavor-card__tag">01 — Amazônia</span>
+            <h3>Original</h3>
+            <p>O rugido clássico. Guaraná puro e cafeína em estado bruto.</p>
+            <a href="#onde-encontrar" class="btn btn--outline btn--sm magnetic" data-cursor="link"><span>Encontrar</span></a>
+          </div>
+        </article>
+
+        <article class="flavor-card" data-flavor="citrus" style="--flavor-hue:-100deg; --flavor-color:#B6FF3C;">
+          <div class="flavor-card__bg"></div>
+          <canvas class="flavor-card__fx"></canvas>
+          <img src="midia/embalagem.png" alt="Jaguar Citrus Strike" class="flavor-card__can" loading="lazy">
+          <div class="flavor-card__body">
+            <span class="flavor-card__tag">02 — Cerrado</span>
+            <h3>Citrus Strike</h3>
+            <p>Acidez cortante. Ataque cítrico para reflexos afiados.</p>
+            <a href="#onde-encontrar" class="btn btn--outline btn--sm magnetic" data-cursor="link"><span>Encontrar</span></a>
+          </div>
+        </article>
+
+        <article class="flavor-card" data-flavor="berry" style="--flavor-hue:220deg; --flavor-color:#B08CFF;">
+          <div class="flavor-card__bg"></div>
+          <canvas class="flavor-card__fx"></canvas>
+          <img src="midia/embalagem.png" alt="Jaguar Berry Night" class="flavor-card__can" loading="lazy">
+          <div class="flavor-card__body">
+            <span class="flavor-card__tag">03 — Noite Fechada</span>
+            <h3>Berry Night</h3>
+            <p>Frutas escuras, silêncio antes do bote. Intenso e envolvente.</p>
+            <a href="#onde-encontrar" class="btn btn--outline btn--sm magnetic" data-cursor="link"><span>Encontrar</span></a>
+          </div>
+        </article>
+
+        <article class="flavor-card" data-flavor="ice" style="--flavor-hue:150deg; --flavor-color:#5CE8E1;">
+          <div class="flavor-card__bg"></div>
+          <canvas class="flavor-card__fx"></canvas>
+          <img src="midia/embalagem.png" alt="Jaguar Ice Fang" class="flavor-card__can" loading="lazy">
+          <div class="flavor-card__body">
+            <span class="flavor-card__tag">04 — Névoa Fria</span>
+            <h3>Ice Fang</h3>
+            <p>Mentol gelado. A mordida que esfria e acelera ao mesmo tempo.</p>
+            <a href="#onde-encontrar" class="btn btn--outline btn--sm magnetic" data-cursor="link"><span>Encontrar</span></a>
+          </div>
+        </article>
+      </div>
+      <div class="flavors__progress" aria-hidden="true"><span id="flavorsProgressFill"></span></div>
+    </div>
+  </section>
+
+  <!-- ============ SEÇÃO 7 — COMPARATIVO ============ -->
+  <section class="compare" id="comparativo" data-reveal-section>
+    <div class="section-inner">
+      <header class="section-head section-head--center">
+        <p class="eyebrow" data-reveal="fade-up">Por que somos diferentes</p>
+        <h2 data-reveal="fade-up" data-delay="1">Um novo padrão de energia</h2>
+      </header>
+
+      <div class="compare__grid">
+        <div class="compare__card compare__card--common" data-reveal="fade-right">
+          <p class="compare__label">Energéticos Comuns</p>
+          <ul class="compare__list">
+            <li><span class="compare__bar" style="--v:35%"></span>Energia<em>35%</em></li>
+            <li><span class="compare__bar" style="--v:40%"></span>Ingredientes<em>40%</em></li>
+            <li><span class="compare__bar" style="--v:30%"></span>Performance<em>30%</em></li>
+            <li><span class="compare__bar" style="--v:45%"></span>Qualidade<em>45%</em></li>
+            <li><span class="compare__bar" style="--v:25%"></span>Design<em>25%</em></li>
+          </ul>
+        </div>
+
+        <div class="compare__card compare__card--jaguar" data-reveal="fade-left">
+          <div class="compare__badge">JAGUAR</div>
+          <p class="compare__label compare__label--gold">Energético Jaguar</p>
+          <ul class="compare__list compare__list--gold">
+            <li><span class="compare__bar" style="--v:96%"></span>Energia<em>96%</em></li>
+            <li><span class="compare__bar" style="--v:98%"></span>Ingredientes<em>98%</em></li>
+            <li><span class="compare__bar" style="--v:95%"></span>Performance<em>95%</em></li>
+            <li><span class="compare__bar" style="--v:99%"></span>Qualidade<em>99%</em></li>
+            <li><span class="compare__bar" style="--v:97%"></span>Design<em>97%</em></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEÇÃO 8 — MANIFESTO ============ -->
+  <section class="manifesto" id="manifesto" data-reveal-section>
+    <div class="manifesto__bg">
+      <img src="midia/home.png" alt="" class="manifesto__img" loading="lazy">
+      <div class="manifesto__vignette"></div>
+    </div>
+
+    <div class="manifesto__marquee manifesto__marquee--top" aria-hidden="true">
+      <div class="manifesto__marquee-track">
+        <span>FOCO</span><span>INSTINTO</span><span>VELOCIDADE</span><span>POTÊNCIA</span><span>ENERGIA</span><span>PERFORMANCE</span>
+        <span>FOCO</span><span>INSTINTO</span><span>VELOCIDADE</span><span>POTÊNCIA</span><span>ENERGIA</span><span>PERFORMANCE</span>
+      </div>
+    </div>
+
+    <div class="section-inner manifesto__inner">
+      <p class="eyebrow manifesto__eyebrow" data-reveal="fade-up">O Manifesto</p>
+      <h2 class="manifesto__quote" data-reveal="blur" data-delay="1">
+        Não existe energia<br>sem <em>instinto</em>.
+      </h2>
+      <p class="manifesto__text body-text" data-reveal="fade-up" data-delay="2">
+        Todo predador conhece o momento exato — aquele segundo entre a hesitação e o ataque.
+        A Jaguar existe para esse segundo: para quem não espera a energia chegar, e sim a liberta.
+      </p>
+      <p class="manifesto__kicker" data-reveal="fade-up" data-delay="3">Essa é a Jaguar.</p>
+    </div>
+
+    <div class="manifesto__marquee manifesto__marquee--bottom" aria-hidden="true">
+      <div class="manifesto__marquee-track manifesto__marquee-track--reverse">
+        <span>LIBERE A FERA</span><span>★</span><span>SEM LIMITES</span><span>★</span><span>TERRITÓRIO JAGUAR</span><span>★</span>
+        <span>LIBERE A FERA</span><span>★</span><span>SEM LIMITES</span><span>★</span><span>TERRITÓRIO JAGUAR</span><span>★</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEÇÃO 9 — ONDE ENCONTRAR ============ -->
+  <section class="locator" id="onde-encontrar" data-reveal-section>
+    <div class="locator__map" aria-hidden="true">
+      <div class="locator__grid-lines"></div>
+      <div class="locator__pin locator__pin--1"></div>
+      <div class="locator__pin locator__pin--2"></div>
+      <div class="locator__pin locator__pin--3"></div>
+      <div class="locator__pin locator__pin--4"></div>
+      <div class="locator__pin locator__pin--5"></div>
+    </div>
+
+    <div class="section-inner locator__inner">
+      <div class="locator__panel" data-reveal="fade-up">
+        <p class="eyebrow">Território Jaguar</p>
+        <h2>Onde Encontrar</h2>
+        <p class="body-text">Localize o ponto de venda mais próximo e entre no território.</p>
+
+        <form class="locator__form" id="locatorForm">
+          <div class="locator__field">
+            <label for="locatorCep">CEP</label>
+            <input type="text" id="locatorCep" name="cep" placeholder="00000-000" inputmode="numeric" autocomplete="postal-code">
+          </div>
+          <div class="locator__field">
+            <label for="locatorCity">Cidade</label>
+            <input type="text" id="locatorCity" name="city" placeholder="Sua cidade" autocomplete="address-level2">
+          </div>
+          <button type="submit" class="btn btn--gold magnetic" data-cursor="link"><span>Encontrar</span></button>
+        </form>
+
+        <p class="locator__result" id="locatorResult" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEÇÃO 10 — FAQ ============ -->
+  <section class="faq" id="faq" data-reveal-section>
+    <div class="section-inner faq__inner">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal="fade-up">Dúvidas</p>
+        <h2 data-reveal="fade-up" data-delay="1">Perguntas Frequentes</h2>
+      </header>
+
+      <div class="accordion" id="accordion">
+        <div class="accordion__item" data-reveal="fade-up" data-delay="0">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>Qual a quantidade de cafeína por lata?</span>
+            <span class="accordion__icon"></span>
+          </button>
+          <div class="accordion__panel">
+            <div class="accordion__panel-inner">Cada lata de 350ml contém uma dose balanceada de cafeína, formulada para energia sustentada sem picos bruscos.</div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-reveal="fade-up" data-delay="1">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>Jaguar é indicado para atividades físicas?</span>
+            <span class="accordion__icon"></span>
+          </button>
+          <div class="accordion__panel">
+            <div class="accordion__panel-inner">Sim. A fórmula com taurina e vitaminas do complexo B foi desenvolvida para sustentar foco e resistência em esforços físicos e mentais intensos.</div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-reveal="fade-up" data-delay="2">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>Onde a Jaguar é produzida?</span>
+            <span class="accordion__icon"></span>
+          </button>
+          <div class="accordion__panel">
+            <div class="accordion__panel-inner">Indústria brasileira, com ingredientes selecionados — incluindo guaraná de origem amazônica.</div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-reveal="fade-up" data-delay="3">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>Quais sabores estão disponíveis?</span>
+            <span class="accordion__icon"></span>
+          </button>
+          <div class="accordion__panel">
+            <div class="accordion__panel-inner">Original, Citrus Strike, Berry Night e Ice Fang — cada um com sua própria personalidade e intensidade.</div>
+          </div>
+        </div>
+
+        <div class="accordion__item" data-reveal="fade-up" data-delay="4">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>Como faço para revender Jaguar?</span>
+            <span class="accordion__icon"></span>
+          </button>
+          <div class="accordion__panel">
+            <div class="accordion__panel-inner">Entre em contato através do nosso canal de parcerias no rodapé da página. Nossa equipe retorna em até 48h.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="site-footer__glow" aria-hidden="true"></div>
+  <div class="site-footer__glow site-footer__glow--2" aria-hidden="true"></div>
+  <span class="site-footer__watermark" aria-hidden="true">JAGUAR</span>
+
+  <div class="section-inner site-footer__grid">
+    <div class="site-footer__brand">
+      <a href="#top" class="site-footer__logo" data-cursor="link">
+        <img src="midia/logo.png" alt="" class="site-footer__logo-mark" aria-hidden="true">
+        <span>JAGUAR</span>
+      </a>
+      <p>Libere a fera que existe em você.</p>
+      <span class="site-footer__tag">★ Energy Drink · Edição Predador</span>
+    </div>
+
+    <nav class="site-footer__links">
+      <h4>Navegar</h4>
+      <a href="#origem">Origem</a>
+      <a href="#ingredientes">Ingredientes</a>
+      <a href="#sabores">Sabores</a>
+      <a href="#onde-encontrar">Onde Encontrar</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="site-footer__social">
+      <h4>Redes</h4>
+      <div class="site-footer__social-icons">
+        <a href="#" class="site-footer__icon site-footer__icon--instagram" data-cursor="link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="#" class="site-footer__icon site-footer__icon--tiktok" data-cursor="link" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.2 1.8 3.7 4 4v3c-1.5 0-2.9-.4-4-1.2v6.4a5.7 5.7 0 1 1-5.7-5.7c.3 0 .6 0 .9.1v3.1a2.6 2.6 0 1 0 1.8 2.5V3h3z"/></svg>
+        </a>
+        <a href="#" class="site-footer__icon site-footer__icon--youtube" data-cursor="link" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.5 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="site-footer__newsletter">
+      <h4>Entre no território</h4>
+      <p>Receba lançamentos antes de todo mundo.</p>
+      <form class="newsletter" id="newsletterForm">
+        <input type="email" placeholder="seu@email.com" required aria-label="Seu e-mail">
+        <button type="submit" class="newsletter__submit magnetic" data-cursor="link" aria-label="Assinar"><span>→</span></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="section-inner site-footer__bottom">
+    <p>© 2026 Jaguar Energy Drink. Todos os direitos reservados.</p>
+    <p>Consuma com moderação. Não recomendado para menores de 18 anos.</p>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
